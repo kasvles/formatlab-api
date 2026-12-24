@@ -27,7 +27,6 @@ equipment_card.png
 Каталог storage/converted создаётся автоматически после первой успешной конвертации. В нём хранятся готовые файлы.
 
 Требования
-
 Python 3.10 или новее.
 LibreOffice для преобразования DOCX в PDF.
 Windows, macOS или Linux.
