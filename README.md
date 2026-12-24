@@ -53,10 +53,6 @@ py -m venv .venv
 powershell
 .venv\Scripts\Activate.ps1
 
-Если PowerShell блокирует активацию, откройте терминал Command Prompt и выполните:
-
-cmd
-.venv\Scripts\activate.bat
 
 Установите библиотеки:
 
@@ -97,7 +93,7 @@ python -m uvicorn convert:app --reload
 
 http://127.0.0.1:8000/  Информация о сервисе 
 http://127.0.0.1:8000/health  Проверка состояния 
-http://127.0.0.1:8000/docs  Swagger UI 
+http://127.0.0.1:8000/docs  Swagger UI
 
 Чтобы остановить приложение, нажмите Ctrl+C в терминале.
 
