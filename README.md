@@ -39,7 +39,7 @@ LibreOffice: https://www.libreoffice.org/download/download-libreoffice/
 
 Установка на Windows
 
-Установите Python и LibreOffice. При установке Python включите параметр Add Python to PATH`.
+Установите Python и LibreOffice. При установке Python включите параметр Add Python to PATH.
 
 Откройте папку проекта в Visual Studio Code и выберите Terminal → New Terminal.
 
